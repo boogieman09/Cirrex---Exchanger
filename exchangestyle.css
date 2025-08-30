@@ -1,0 +1,381 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    height: 100dvh;
+}
+
+body {
+    padding: 1.5rem 2rem;
+    height: 100%;
+    background-image: url(ibrahim-boran-_aUwE2DnIPg-unsplash.jpg);
+    background-color: #141F26;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-clip: content-box;
+    background-blend-mode:multiply;
+    position: relative;
+}
+
+::selection {
+    color: white;
+    background-color: #07D98C;
+}
+
+/* Head Section and navbar */
+.headNav nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+}
+
+.headNav img {
+    width: 10%;
+    height: 5%;
+    animation: leftmove 1s;
+}
+
+@keyframes leftmove {
+    from { opacity: 0; transform: translateX(-2rem);}
+    to { opacity: 1; transform: translateX(0);}
+}
+
+#bkBtn {
+    border: 0.1rem solid #07D98C;
+    outline: none;
+    padding: 0.2rem 0.3rem;
+    border-radius: 0.5rem;
+    width: 2rem;
+    background-color: transparent;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    animation: fade 1s;
+}
+
+#bkBtn:hover {
+    color: #141F26;
+    background-color: #07D98C;
+    width: 2.5rem;
+}
+
+#bkBtn:active {
+    width: 2.5rem;
+    color: white;
+    transform: scale(0.9);
+    background-color: #141F26;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateX(2rem);}
+    to { opacity: 1;}
+}
+
+/* Main Section*/
+.exchangeDisplay {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 1rem auto;
+    width: 50%;
+    height: 85%;
+    border: 0.1rem solid #07d98ca9;
+    border-radius: 1rem;
+    background-color: rgba(245, 245, 245, 0.151);
+    filter: drop-shadow(0 0 5rem #07D98C);
+    animation: popup 1s;
+    position: relative;
+    overflow: hidden;
+    padding: 1.5rem;
+}
+
+@keyframes popup {
+    from { opacity: 0; transform: scale(1.1);}
+    to { opacity: 1; transform: scale(1);}
+}
+
+.amount {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.amount p {
+    font-size: 3rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.amount input {
+    border: none;
+    outline: none;
+    padding: 0.5rem 2rem;
+    width: 100%;
+    border-radius: 0.3rem;
+    text-align: center;
+    font-size: 1.2rem;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+#droplist {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 1rem;
+    width: 100%;
+    position: relative;
+    z-index: 10;
+}
+
+.swapIcon {
+    color: #07D98C;
+    font-size: 1.5rem;
+    cursor: pointer;
+    z-index: 1;
+    transition: 0.4s ease-in-out;
+}
+
+.swapIcon:hover {
+    color: #141F26;
+    transform: rotate(180deg);
+}
+
+#from, #to {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    position: relative; 
+}
+
+#from p, #to p {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.selectBox {
+    position: relative;
+    display: inline-block;
+    z-index: 1000; 
+}
+
+/* Main select element */
+.selectBox select {
+    border: none;
+    outline: none;
+    padding: 0.5rem 0.8rem;
+    width: 10rem;
+    border-radius: 0.8rem;
+    cursor: pointer;
+    background-color: #07D98C;
+    color: #141F26;
+    font-size: 1rem;
+    font-weight: 700;
+    appearance: none;
+}
+
+.selectBox option {
+    background-color: #141F26;
+    color: #07D98C;
+}
+
+
+.exghanceMsg {
+    color: white;
+    border: 0.1rem solid #07D98C;
+    border-radius: 0.5rem;
+    font-size: 1.2rem;
+    text-align: center;
+    font-weight: 700;
+    line-height: 2;
+    margin-top: 1.1rem;
+}
+
+#getBtn {
+    text-align: center;
+    width: 100%;
+    height: 25%;
+    margin-top: 1rem;
+    border-radius: 1rem;
+    border: none;
+    outline: none;
+    background-color: #07D98C;
+    color: #141F26;
+    font-size: 2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.4s;
+}
+
+#getBtn:hover {
+    background-color: #141F26;
+    color: #07D98C;
+}
+
+
+@media screen and (max-width: 481px) {
+    .headNav img {
+        width: 50%;
+    }
+
+    .exchangeDisplay {
+        width: 100%;
+        padding: 2rem;
+        margin-top: 2rem;
+    }
+
+    .amount p {
+        font-size: 1.5rem;
+    }
+
+    .amount input {
+        width: 100%;
+    }
+
+    #droplist {
+        width: 10%;
+        flex-direction: column;
+        margin: 0 auto;
+        gap: 0.5rem;
+    }
+
+    .swapIcon{
+        font-size: 1rem;
+        transform: rotate(90deg);
+    }
+    .swapIcon:hover{
+        transform: rotate(-90deg);
+    }
+
+    #from p, #to p {
+        font-size: 1rem;
+    }
+
+    .selectBox select {
+        width: 4rem;
+    }
+
+    .exghanceMsg {
+        font-size: 0.8rem;
+    }
+
+    #getBtn {
+        font-size: 1rem;
+        height: 10%;
+        border-radius: 0.5rem;
+    }
+
+
+}
+@media screen and (min-width: 481px) and (max-width: 768px){
+    .headNav img {
+        width: 25%;
+    }
+
+    .exchangeDisplay {
+        width: 60%;
+        padding: 2rem;
+        margin-top: 2rem;
+    }
+
+    .amount p {
+        font-size: 1.5rem;
+    }
+
+    .amount input {
+        width: 100%;
+    }
+
+    #droplist {
+        width: 100%;
+        gap: 0.5rem;
+    }
+
+    .swapIcon{
+        font-size: 1.5rem;
+    }
+
+    #from p, #to p {
+        font-size: 1.1rem;
+    }
+
+    .selectBox select {
+        width: 4rem;
+    }
+
+    .exghanceMsg {
+        font-size: 1rem;
+    }
+
+    #getBtn {
+        font-size: 2rem;
+        height: 20%;
+        border-radius: 0.5rem;
+    }
+
+
+}
+@media screen and (min-width: 769px) and (max-width: 1024px){
+    .headNav img {
+        width: 15%;
+    }
+
+    .exchangeDisplay {
+        width: 60%;
+        padding: 2rem;
+        margin-top: 2rem;
+    }
+
+    .amount p {
+        font-size: 2rem;
+    }
+
+    .amount input {
+        width: 100%;
+    }
+
+    #droplist {
+        width: 100%;
+        gap: 0.5rem;
+    }
+
+    .swapIcon{
+        font-size: 1.5rem;
+    }
+
+    #from p, #to p {
+        font-size: 1.5rem;
+    }
+
+    .selectBox select {
+        width: 5rem;
+    }
+
+    .exghanceMsg {
+        font-size: 1.2rem;
+    }
+
+    #getBtn {
+        font-size: 2.5rem;
+        height: 25%;
+        border-radius: 0.5rem;
+    }
+
+
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="exchangestyle.css">
+    <link rel="shortcut icon" href="FavIcon.png" type="image/x-icon">
+    <script src="https://kit.fontawesome.com/819b2b4b3a.js" crossorigin="anonymous"></script>
+    <title>Exchange</title>
+</head>
+<body>
+    <header class="headNav">
+        <nav>
+            <img src="Dark-2.png" alt="logo.png" class="mainLogo" width="1135px" height="203px">
+            <button type="button" id="bkBtn"><i class="fa-solid fa-arrow-left"></i></button>
+        </nav>
+    </header>
+    <main class="exchangeDisplay">
+        <form action="#">
+            <section class="amount">
+                <p>ENTER AMOUNT</p>
+                <input type="text" value="">
+            </section>
+            <section id="droplist">
+                <section id="from">
+                    <p>From</p>
+                    <section class="selectBox">
+                        <select>
+                            <button><selectedcontent></selectedcontent></button>
+                        </select>
+                    </section>
+                </section>
+                <section class="swapIcon"><i class="fa-solid fa-arrow-right-arrow-left"></i></section>
+                <section id="to">
+                    <p>To </p>
+                    <section class="selectBox">
+                        <select></select>
+                    </section>
+                </section>
+            </section>
+            <section class="exghanceMsg"></section>
+            <button id="getBtn">Exchange</button>
+        </form>
+    </main>
+    <script src="exchangescript.js"></script>
+</body>
+</html>

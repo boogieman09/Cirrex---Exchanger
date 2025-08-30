@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    height: 100dvh;
+}
+
+body {
+    padding: 1.5rem 2rem;
+    height: 100%;
+    background-image: url(ibrahim-boran-_aUwE2DnIPg-unsplash.jpg);
+    background-color: #141F26;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-clip: content-box;
+    background-blend-mode:multiply;
+}
+
+/* Head Section and navbar */
+
+.headNav nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+}
+
+.headNav img {
+    width: 10%;
+    height: 5%;
+}
+
+#navBtn {
+    border: 0.1rem solid #07D98C;
+    outline: none;
+    padding: 0.5rem 0.5rem;
+    border-radius: 0.5rem;
+    background-color: transparent;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#navBtn:hover {
+    color: #141F26;
+    background-color: #07D98C;
+}
+
+#navBtn:active {
+    color: white;
+    transform: scale(0.9);
+    background-color: #141F26;
+}
+#bkBtn {
+    border: 0.1rem solid #07D98C;
+    outline: none;
+    padding: 0.5rem 0.5rem;
+    border-radius: 0.5rem;
+    background-color: transparent;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#bkBtn:hover {
+    color: #141F26;
+    background-color: #07D98C;
+}
+
+#bkBtn:active {
+    color: white;
+    transform: scale(0.9);
+    background-color: #141F26;
+}
+
+.headNav {
+    animation: fade 2s;
+}
+
+@keyframes fade {
+    from { opacity: 0;}
+    to { opacity: 1;}
+}
+
+/* Main Section */
+
+.main1 {
+    display: flex;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 5%;
+    gap: 0.5rem;
+    cursor: default;
+}
+.main1 h1 {
+    color: transparent;
+    -webkit-text-stroke: 0.2rem #07D98C;
+    font-size: 20rem;
+    line-height: 1;
+    animation: popup 1.5s;
+}
+
+.main1 p {
+    font-size: 1.5rem;
+    color: white;
+    animation: fade2 5s;
+    font-weight: 400;
+    line-height: 1;
+}
+
+@keyframes popup {
+    0% {
+        opacity: 0;
+        transform: scale(0);
+    }
+    50% {
+        opacity: 100;
+        transform: scale(1.2);
+    }
+    100% {
+        opacity: 100;
+        transform: scale(1);
+    }
+}
+
+@media screen and (max-width: 481px){
+    
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .headNav nav {
+        flex-direction: column;
+    }
+    .headNav img {
+        width: 70%;
+    }
+
+    #navBtn {
+        width: 50%;
+        height: 25%;
+        font-size: 0.8rem;
+    }
+
+    .main1 h1 {
+        margin-top: 2rem;
+        font-size: 5.5rem;
+        -webkit-text-stroke: 0.1rem #07D98C;
+    }
+
+    .main1 p {
+        font-size: 0.8rem;
+    }
+}
+
+@media screen and (min-width: 481px) and (max-width: 768px) {
+
+    .headNav img {
+        width: 20%;
+    }
+
+    #navBtn {
+        width: 17%;
+        height: 25%;
+        font-size: 0.8rem;
+    }
+
+    .main1 h1 {
+        margin-top: 5rem;
+        font-size: 12rem;
+        -webkit-text-stroke: 0.1rem #07D98C;
+    }
+
+    .main1 p {
+        font-size: 1rem;
+    }
+
+
+}
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+
+    .headNav img {
+        width: 15%;
+    }
+
+    #navBtn {
+        width: 15%;
+        height: 25%;
+        font-size: 1rem;
+    }
+
+    .main1 h1 {
+        margin-top: 5rem;
+        font-size: 17rem;
+        -webkit-text-stroke: 0.1rem #07D98C;
+    }
+
+    .main1 p {
+        font-size: 2rem;
+    }
+
+
+}
